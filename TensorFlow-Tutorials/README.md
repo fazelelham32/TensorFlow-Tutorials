@@ -9,7 +9,7 @@ Original author is [Magnus Erik Hvass Pedersen](http://www.hvass-labs.org)
 * These tutorials are intended for beginners in Deep Learning and TensorFlow.
 * Each tutorial covers a single topic.
 * The source-code is well-documented.
-* There is a [YouTube video](https://www.youtube.com/playlist?list=PL9Hr9sNUjfsmEu1ZniY0XpHSzl5uihcXZ) for each tutorial.
+
 
 ## Tutorials
 
